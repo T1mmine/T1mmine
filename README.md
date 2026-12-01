@@ -8,7 +8,7 @@ monitor that reads the hardware without touching the game, a caption tool for my
 YouTube Shorts. I'm looking for an internship or junior role in **systems
 programming**, **backend development** or **hardware-software integration**.
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <img src="assets/sec01.svg" width="100%" alt="01 NOVA, desktop assistant, private">
 
@@ -28,7 +28,7 @@ measured against frozen test sets before they go in.
 
 `Python` `Ollama` `ChromaDB` `Tauri` `three.js` · private repo, happy to walk through it
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <img src="assets/sec02.svg" width="100%" alt="02 Bravo AI, mobile app, hackathon team">
 
@@ -45,7 +45,7 @@ a real phone.
 
 `Flutter` `FastAPI` `PostgreSQL` `Ollama`
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <img src="assets/sec03.svg" width="100%" alt="03 Worldsmith, web app, live">
 
@@ -63,7 +63,7 @@ the sandbox to the Python server and the deploy.
 
 `JavaScript` `three.js` `Python` `Web Workers` · [try it live](https://worldsmith.onrender.com)
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <img src="assets/sec04.svg" width="100%" alt="04 GPU Micro-Profiler, C++17, Windows, public">
 
@@ -106,7 +106,7 @@ through other providers and aren't counted yet. Next up is per-kernel metrics wi
 
 `C++17` `Win32` `ETW` `NVML` `Dear ImGui` `CMake` · [source](https://github.com/T1mmine/gpu-micro-profiler)
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <img src="assets/sec05.svg" width="100%" alt="05 autosub, Python, Premiere Pro, public">
 
@@ -135,8 +135,8 @@ itself: same words, three presets.
 
 `Python` `faster-whisper` `ffmpeg` `Pillow` `Premiere Pro CEP` · [source](https://github.com/T1mmine/autosub)
 
-<br>
+<p align="center"><img src="assets/spacer.svg" width="100%" alt=""></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/toprak-s%C3%BCmer-580b88402/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/toprak-s%C3%BCmer-580b88402/"><img src="assets/footer.svg" width="100%" alt="Toprak Sümer. Open to internships and junior roles in systems, backend and hardware-software integration. LinkedIn."></a>
 </p>
